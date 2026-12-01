@@ -227,7 +227,7 @@ if len(text) > 2:
 
 async def main():
 logging.info("Ali Bot is starting...")
-await bot.start()
+await bot.start(305)
 
 if name == "main":
-asyncio.run(main())
+asyncio.run(main(305)
