@@ -230,4 +230,4 @@ logging.info("Ali Bot is starting...")
 await bot.start(305)
 
 if name == "main":
-asyncio.run(main(305)
+asyncio.run(main(bot)
